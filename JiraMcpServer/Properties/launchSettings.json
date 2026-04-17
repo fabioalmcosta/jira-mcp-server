@@ -1,0 +1,25 @@
+{
+  "profiles": {
+    "JiraMcpServer": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:5006",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "Docker": {
+      "commandName": "Docker",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:5006",
+      "publishAllPorts": false,
+      "useSSL": false,
+      "httpPort": 5006,
+      "DockerDefaultTargetOS": "Linux",
+      "environmentVariables": {
+        "ASPNETCORE_URLS": "http://+:5006",
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
